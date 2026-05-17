@@ -1,0 +1,3 @@
+#! /usr/bin/bash
+echo "软件包安装完成"
+echo "输入nasyt进入"

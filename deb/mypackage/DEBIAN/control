@@ -1,0 +1,8 @@
+Package: nasyt
+Architecture: all
+Installed-Size: 18552
+Maintainer: @nasyt
+Version: 2.1.1.3
+Homepage: linux.class2.icu
+Suggests: bash
+Description: nasyt client
